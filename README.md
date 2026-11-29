@@ -78,7 +78,7 @@ Open the dashboard URL. Rate each meme 1-10. A leaderboard updates live as you r
 |-----------|-------------|---------|
 | **Node.js 18+** | Runtime | [nodejs.org](https://nodejs.org) |
 | **Anthropic API key** | Claude writes meme captions | [console.anthropic.com](https://console.anthropic.com) |
-| **[Visa CLI](https://github.com/nickstuddmedia/visa-cli)** | Generates images via fal.ai (paid with enrolled card) | `npm i -g @anthropic-ai/visa-cli` |
+| **[Visa CLI](https://app.visacli.sh/docs)** | Generates images via fal.ai (paid with enrolled card) | `npm i -g @visa/cli` |
 | **[agentcash](https://www.npmjs.com/package/agentcash)** | Pays for Reddit scanning + file hosting (USDC micropayments) | `npx agentcash@latest setup` |
 | **ImageMagick** | Overlays Impact font text on images | `brew install imagemagick` |
 
