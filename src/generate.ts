@@ -26,7 +26,7 @@ class VisaCliMcp {
   constructor() {
     // Resolve Visa CLI MCP server — installed as a dependency or globally
     const serverPath = process.env.VISA_CLI_MCP_PATH
-      || require.resolve('@anthropic-ai/visa-cli/dist/mcp-server/index.js');
+      || require.resolve('@visa/cli/dist/mcp-server/index.js');
     this.child = spawn('node', [serverPath], {
       stdio: ['pipe', 'pipe', 'pipe'],
       env: { ...process.env },
